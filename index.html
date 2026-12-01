@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -15,18 +15,19 @@
 <p>A demo store used to test Jralo. It is not a real shop and sells nothing.</p>
 <h3>Featured mug</h3>
 <div class="card">
-<img src="mug.svg" width="200" height="200">
+<img src="mug.svg" width="200" height="200" alt="Terracotta stoneware mug">
 <p class="price">$18.00</p>
 <a href="product.html">Click here</a>
 </div>
 <div class="card">
-<img src="mug-blue.jpg" width="200" height="200">
+<img src="mug-blue.jpg" width="200" height="200" alt="Blue stoneware mug">
 <p class="price">$22.00</p>
 <a href="product.html">Click here</a>
 </div>
 <form action="http://example.com/subscribe" method="post">
-<input type="email" name="email" placeholder="Your email">
-<button class="btn"><span class="ico"></span></button>
+<label for="email" class="sr-only">Your email</label>
+<input type="email" id="email" name="email" placeholder="Your email">
+<button class="btn" aria-label="Subscribe"><span class="ico" aria-hidden="true"></span></button>
 </form>
 <p class="note">Follow us: <a href="https://example.org/harbor" target="_blank">our page</a></p>
 </main>
